@@ -1,5 +1,6 @@
 ifndef::env-github[:icons: font]
-:toc: preamble
+:toc: macro
+:toc-title:
 :toclevels: 2
 :sectanchors:
 
@@ -38,6 +39,15 @@ Require Nushell as the host shell for tailored CLIs (validate + optional relaunc
 link:https://github.com/openshellorg/nu-require/issues[Report Bug] ·
 link:https://github.com/openshellorg/nu-require/issues[Request Feature]
 endif::[]
+
+++++
+<details>
+<summary>Table of Contents</summary>
+++++
+toc::[]
+++++
+</details>
+++++
 
 == About The Project
 
