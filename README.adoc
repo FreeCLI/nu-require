@@ -8,36 +8,36 @@ ifdef::env-github[]
 ++++
 <a id="readme-top"></a>
 <div align="center">
-<a href="https://github.com/openshellorg/nu-require/graphs/contributors"><img src="https://img.shields.io/github/contributors/openshellorg/nu-require.svg?style=for-the-badge" alt="Contributors"></a>
-<a href="https://github.com/openshellorg/nu-require/network/members"><img src="https://img.shields.io/github/forks/openshellorg/nu-require.svg?style=for-the-badge" alt="Forks"></a>
-<a href="https://github.com/openshellorg/nu-require/stargazers"><img src="https://img.shields.io/github/stars/openshellorg/nu-require.svg?style=for-the-badge" alt="Stars"></a>
-<a href="https://github.com/openshellorg/nu-require/issues"><img src="https://img.shields.io/github/issues/openshellorg/nu-require.svg?style=for-the-badge" alt="Issues"></a>
-<a href="https://github.com/openshellorg/nu-require/blob/main/LICENSE"><img src="https://img.shields.io/github/license/openshellorg/nu-require.svg?style=for-the-badge" alt="License"></a>
+<a href="https://github.com/FreeCLI/nu-require/graphs/contributors"><img src="https://img.shields.io/github/contributors/FreeCLI/nu-require.svg?style=for-the-badge" alt="Contributors"></a>
+<a href="https://github.com/FreeCLI/nu-require/network/members"><img src="https://img.shields.io/github/forks/FreeCLI/nu-require.svg?style=for-the-badge" alt="Forks"></a>
+<a href="https://github.com/FreeCLI/nu-require/stargazers"><img src="https://img.shields.io/github/stars/FreeCLI/nu-require.svg?style=for-the-badge" alt="Stars"></a>
+<a href="https://github.com/FreeCLI/nu-require/issues"><img src="https://img.shields.io/github/issues/FreeCLI/nu-require.svg?style=for-the-badge" alt="Issues"></a>
+<a href="https://github.com/FreeCLI/nu-require/blob/main/LICENSE"><img src="https://img.shields.io/github/license/FreeCLI/nu-require.svg?style=for-the-badge" alt="License"></a>
 <br />
 <h3 align="center">nu-require</h3>
 <p align="center">
 Require Nushell as the host shell for tailored CLIs (validate + optional relaunch/install).<br />
-<a href="https://github.com/openshellorg/nu-require/issues">Report Bug</a>
+<a href="https://github.com/FreeCLI/nu-require/issues">Report Bug</a>
 &middot;
-<a href="https://github.com/openshellorg/nu-require/issues">Request Feature</a>
+<a href="https://github.com/FreeCLI/nu-require/issues">Request Feature</a>
 </p>
 </div>
 ++++
 endif::[]
 
 ifndef::env-github[]
-image:https://img.shields.io/github/contributors/openshellorg/nu-require.svg?style=for-the-badge[Contributors,link=https://github.com/openshellorg/nu-require/graphs/contributors]
-image:https://img.shields.io/github/forks/openshellorg/nu-require.svg?style=for-the-badge[Forks,link=https://github.com/openshellorg/nu-require/network/members]
-image:https://img.shields.io/github/stars/openshellorg/nu-require.svg?style=for-the-badge[Stars,link=https://github.com/openshellorg/nu-require/stargazers]
-image:https://img.shields.io/github/issues/openshellorg/nu-require.svg?style=for-the-badge[Issues,link=https://github.com/openshellorg/nu-require/issues]
-image:https://img.shields.io/github/license/openshellorg/nu-require.svg?style=for-the-badge[License,link=https://github.com/openshellorg/nu-require/blob/main/LICENSE]
+image:https://img.shields.io/github/contributors/FreeCLI/nu-require.svg?style=for-the-badge[Contributors,link=https://github.com/FreeCLI/nu-require/graphs/contributors]
+image:https://img.shields.io/github/forks/FreeCLI/nu-require.svg?style=for-the-badge[Forks,link=https://github.com/FreeCLI/nu-require/network/members]
+image:https://img.shields.io/github/stars/FreeCLI/nu-require.svg?style=for-the-badge[Stars,link=https://github.com/FreeCLI/nu-require/stargazers]
+image:https://img.shields.io/github/issues/FreeCLI/nu-require.svg?style=for-the-badge[Issues,link=https://github.com/FreeCLI/nu-require/issues]
+image:https://img.shields.io/github/license/FreeCLI/nu-require.svg?style=for-the-badge[License,link=https://github.com/FreeCLI/nu-require/blob/main/LICENSE]
 
 = nu-require
 
 Require Nushell as the host shell for tailored CLIs (validate + optional relaunch/install).
 
-link:https://github.com/openshellorg/nu-require/issues[Report Bug] ·
-link:https://github.com/openshellorg/nu-require/issues[Request Feature]
+link:https://github.com/FreeCLI/nu-require/issues[Report Bug] ·
+link:https://github.com/FreeCLI/nu-require/issues[Request Feature]
 endif::[]
 
 ++++
@@ -97,7 +97,7 @@ See `packages/nu-require/` for the implementation.
 ++++
 == Related
 
-* https://github.com/openshellorg/shell-architecture — architecture thesis
+* https://github.com/FreeCLI/shell-architecture — architecture thesis
 * https://github.com/openshellorg/docs — SOS flag syntax / certification
 * https://www.nushell.sh/ — Nushell homepage
 
@@ -110,10 +110,10 @@ MIT — see link:LICENSE[LICENSE].
 ++++
 == Contact
 
-Open Shell Org — openshell@devcentr.org
+FreeCLI — openshell@devcentr.org
 
-* Project: https://github.com/openshellorg/nu-require
-* Site: https://openshellorg.github.io
+* Project: https://github.com/FreeCLI/nu-require
+* Site: https://freecli.org
 
 ++++
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
