@@ -4,6 +4,10 @@
 
 * The README contents list now sits under the header inside the expander.
 
+== 2026-12-05
+
+* Renamed for FreeCLI: OpenShellOrg is now FreeCLI (freecli.org) and open-shell is now Plus Shell (`plush`); links point to github.com/FreeCLI and docs.freecli.org.
+
 == Unreleased
 
 * Docs: credit Ryan Johnson (AMDphreak) on `nu-require` module index page attributes.
