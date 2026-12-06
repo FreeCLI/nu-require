@@ -38,4 +38,4 @@ The tool still *requires* Nushell as the real host; it does not pretend bash/pws
 * Pretend TUI frameworks solve the pipe/layout split
 
 Companion standards live in xref:shell-architecture::index.adoc[shell-architecture].
-Flag-syntax certification remains SOS in xref:open-shell-org::index.adoc[open-shell-org].
+Flag-syntax certification remains SOS in xref:freecli::index.adoc[FreeCLI].

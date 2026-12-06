@@ -37,6 +37,6 @@ Behavior:
 == Related
 
 * xref:shell-architecture::index.adoc[shell-architecture] — architecture thesis
-* xref:open-shell-org::index.adoc[open-shell-org] — SOS flag syntax / certification
+* xref:freecli::index.adoc[FreeCLI] — SOS flag syntax / certification
 * xref:nu-emit:index.adoc[nu-emit] — structured emit for Nushell
 * https://www.nushell.sh/[Nushell]
