@@ -1,0 +1,18 @@
+= nu-require Changelog
+:navtitle: Changelog
+
+== 2026-12-05
+
+* Renamed for FreeCLI: OpenShellOrg is now FreeCLI (freecli.org) and open-shell is now Plus Shell (`plush`); links point to github.com/FreeCLI and docs.freecli.org.
+
+== 2026-11-15
+
+* The README contents list now sits under the header inside the expander.
+
+== Unreleased
+
+* Docs: credit Ryan Johnson (AMDphreak) on `nu-require` module index page attributes.
+* Docs: register under shared Antora component `tools` (`nu-require` module); cold-reader overview lede.
+* Relaunch path: when `nu` is on PATH but the host shell is not Nushell, print a message and re-exec the CLI under `nu` (default `relaunch: true`).
+* Loop guard via `NU_REQUIRE_RELAUNCHED`.
+* Initial scaffold: AsciiDoc docs, TypeScript `validate()` stub, MIT license.

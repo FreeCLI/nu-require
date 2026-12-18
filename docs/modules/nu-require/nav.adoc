@@ -3,3 +3,4 @@
 * xref:api.adoc[TypeScript API]
 * xref:relaunch.adoc[Relaunch Behavior]
 * xref:install-offer.adoc[Install Offer]
+* xref:changelog.adoc[Changelog]
