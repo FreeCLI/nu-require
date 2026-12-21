@@ -23,3 +23,6 @@ node_modules/
 !/.github/workflows/encoding-guard.yml
 !/.editorconfig
 !/.gitattributes
+!.github/
+!.github/workflows/
+!.github/workflows/notify-docs-hub.yml
